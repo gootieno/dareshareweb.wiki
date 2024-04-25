@@ -23,7 +23,7 @@ Our application leverages Firebase Firestore to manage dynamic data, organized i
 - **GameSessions**: Tracks live sessions, their participants, and statuses.
 - **Users**: Stores user profiles and authentication data.
 
-Detailed schema information can be accessed in the [Schema Documentation](https://github.com/gootieno/dareshareweb/wiki/Firebase+Database).
+Detailed schema information can be accessed in the [Schema Documentation](https://github.com/gootieno/dareshareweb/wiki/Firebase-Collections).
 
 ### Tools and Technologies
 
