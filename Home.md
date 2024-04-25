@@ -1,6 +1,6 @@
 # Interactive Gaming Platform Wiki Home
 
-Welcome to the repository for our Interactive Gaming Platform, where users can engage in virtual game sessions with a variety of games. This document serves as the home for our project's wiki, providing an overview, key features, technical details, and guidance on contributions.
+Welcome to dareshare, where users can engage in virtual game sessions with a variety of games. This document serves as the home for our project's wiki, providing an overview, key features, technical details, and guidance on contributions.
 
 ## Overview
 
